@@ -1,0 +1,42 @@
+{
+  "name": "xby-ocr-pro",
+  "version": "1.0.0",
+  "description": "高精度文字识别。输入包含文本的图像，自动检测并识别内容。适用于各类文档、广告牌、屏幕截图等场景。",
+  "keywords": [
+    "xby-ocr-pro",
+    "xby",
+    "ocr",
+    "pro",
+    "文本",
+    "识别",
+    "OCR",
+    "(",
+    "增强版",
+    ")"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-ocr-pro.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-ocr-pro/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
